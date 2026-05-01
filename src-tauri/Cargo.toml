@@ -16,9 +16,9 @@ tauri-build = { version = "2", features = [] }
 hex = "0.4.3"
 indexmap = "2.12.1"
 keyring = "4.0.0-alpha.6"
-keyring-core = "0.7.2"
+keyring-core = "1.0.0"
 serde = { version = "1.0.228", features = ["derive"] }
-tauri = { version = "2.9.5", features = [] }
+tauri = { version = "2.11.0", features = [] }
 tauri-plugin-os = "2.3.2"
 
 [patch.crates-io]
